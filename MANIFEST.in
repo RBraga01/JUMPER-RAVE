@@ -1,0 +1,2 @@
+recursive-include docs *.md *.jpg *.mp4
+include tests/test_replay.py

@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+jump.jpg
+*.blend
+*.blend1
+*.npz
+*.pt
+*.log
+.env
+.env.*
