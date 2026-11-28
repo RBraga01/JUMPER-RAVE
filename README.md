@@ -4,7 +4,9 @@ One toy. Infinite characters.
 
 A six-legged robot takes a tumble, gets back on the beat and joins 99 other Jumpers on the dance floor. The film stages recorded motion in Blender. This repository lets you replay the lead dancer’s final jump in MuJoCo and see all 16 shells worn by the cast.
 
-[Watch the closing jump and bow · silent MP4](docs/media/encore.mp4) · [Meet the 16 skins](docs/SKINS.md)
+[![Jumper jumps, lands on the stage and takes a bow with both claws open](docs/media/encore.avif)](https://youtu.be/J_yQRcbueYU)
+
+[Watch the full film on YouTube](https://youtu.be/J_yQRcbueYU) · [Meet the 16 skins](docs/SKINS.md)
 
 ![Native MuJoCo view of Jumper airborne, with all six limbs clear of the stage and its shadow below](docs/media/mujoco-apex.jpg)
 
