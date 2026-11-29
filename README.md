@@ -6,9 +6,11 @@ A six-legged robot takes a tumble, gets back on the beat and joins 99 other Jump
 
 [![Jumper jumps, lands on the stage and takes a bow with both claws open](docs/media/encore.avif)](https://youtu.be/J_yQRcbueYU)
 
-[Watch the full film on YouTube](https://youtu.be/J_yQRcbueYU) · [Explore the 20 skins in 360°](docs/SKINS.md)
+[Watch the full film on YouTube](https://youtu.be/J_yQRcbueYU) · [Explore the 20 skins and the Double Crab bonus in 360°](docs/SKINS.md)
 
 The film featured 16 skins. [Luxury Noir](docs/skins/luxury-noir.md), [Fire Horse](docs/skins/fire-horse.md), [Rust Bucket](docs/skins/rust-bucket.md) and [Squishy](docs/skins/squishy.md) joined the collection afterwards. Select any portrait in the gallery to see the shell, legs and claws from every angle.
+
+**Double Crab** is a bonus design for two Jumpers. A shared dorsal cover lets one walk, roll the pair onto its twin and take over again after a backward roll. [Watch the Twins clip and replay it in MuJoCo](docs/skins/double-crab.md)
 
 ![Native MuJoCo view of Jumper airborne, with all six limbs clear of the stage and its shadow below](docs/media/mujoco-apex.jpg)
 

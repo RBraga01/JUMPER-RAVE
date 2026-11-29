@@ -9,7 +9,7 @@ description = "Replay the stage jump from JUMPER RAVE in native MuJoCo."
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
-license-files = ["LICENSE", "THIRD_PARTY.md", "licenses/Apache-2.0.txt"]
+license-files = ["LICENSE", "THIRD_PARTY.md", "licenses/Apache-2.0.txt", "licenses/Jumper-NOTICE.txt"]
 dependencies = ["mujoco==3.11.0", "numpy>=2.0,<3", "pillow>=10"]
 
 [project.scripts]

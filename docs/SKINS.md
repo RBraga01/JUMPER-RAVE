@@ -34,4 +34,10 @@ These are the current studio editions of the designs that appeared in JUMPER RAV
 | **19 · [Rust Bucket](skins/rust-bucket.md)** | **20 · [Squishy](skins/squishy.md)** |
 | [![Flaking red oxide and dark pits cover the iron. A rolled rim, folded wire handle and stencilled repair plates recall a salvaged steel pail.](media/skins/rust-bucket.jpg)](skins/rust-bucket.md) | [![Five rounded cushion chambers blend apricot and lilac. Raised dots and piping continue across the limbs.](media/skins/squishy.jpg)](skins/squishy.md) |
 
+## Bonus design for two robots
+
+**[Double Crab](skins/double-crab.md)** joins two Jumpers back to back. Its page includes the 360° view, the walking and tumbling sequence, and the shared cover model.
+
+[![Teal and coral Jumpers joined by a narrow band between their shells](media/skins/double-crab.jpg)](skins/double-crab.md)
+
 [Return to the film and simulator replay](../README.md)

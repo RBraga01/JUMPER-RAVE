@@ -1,2 +1,4 @@
-recursive-include docs *.md *.jpg *.mp4 *.avif
+recursive-include docs *.md *.html *.jpg *.mp4 *.avif
+recursive-include examples/double-crab *.py *.md *.json *.xml *.csv *.gz *.npz
 include tests/test_replay.py
+include tests/test_twins.py

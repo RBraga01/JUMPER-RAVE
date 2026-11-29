@@ -37,11 +37,12 @@ def load_stage(model_path, take, joints):
     return mujoco.MjModel.from_xml_string(ET.tostring(root, encoding="unicode"))
 
 
-def motor_step(target, position, speed, heat, kp, kd, dt):
+def motor_step(target, position, speed, heat, kp, kd, dt, *, availability=1.0):
     rate = np.abs(speed)
     limit = np.minimum(np.where(heat >= 1, 1.2, 1.7464),
                        1.7464 * np.exp(-np.maximum(rate - 30.7352, 0) / 25.1851))
     limit[rate >= 63.9838] = 0
+    limit *= availability
     torque = np.clip(kp * (target - position) - kd * speed, -limit, limit)
     thermal_time = .3 / -np.log(1 - (1.2 / 1.7464) ** 2)
     heat += dt / thermal_time * ((torque / 1.2) ** 2 - heat)
