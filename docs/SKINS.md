@@ -1,33 +1,37 @@
 # The skins of JUMPER RAVE
 
-Sixteen shells in their order of appearance in the opening rotation. Each portrait uses the same dance pose, camera and light so you can compare the silhouettes, from Samurai’s crescent to Mixtape’s cassette deck.
+Select a portrait to see its full 360° rotation. The studio renders show all 20 skins in the same pose. If you have cloned the repository, open `docs/skins.html` in your browser to move between them with the arrow keys.
+
+## The 16 skins from the film
+
+These are the current studio editions of the designs that appeared in JUMPER RAVE.
 
 | | |
 | --- | --- |
-| **Classic** | **Bumblebee** |
-| ![Coral shell with a white rim](media/skins/classic.jpg) | ![Honey-yellow shell and dark faceplate](media/skins/bumblebee.jpg) |
-| Coral shell with a white rim | Honey-yellow shell and dark faceplate |
-| **Space Ranger** | **Brick Builder** |
-| ![Ivory armour and a raised back plate](media/skins/space-ranger.jpg) | ![Multicoloured studs on a blue shell](media/skins/brick-builder.jpg) |
-| Ivory armour and a raised back plate | Multicoloured studs on a blue shell |
-| **Samurai** | **Cyberpunk** |
-| ![A gold crescent above lacquer-red armour](media/skins/samurai.jpg) | ![Cyan and magenta fins on a violet shell](media/skins/cyberpunk.jpg) |
-| A gold crescent above lacquer-red armour | Cyan and magenta fins on a violet shell |
-| **Racer** | **Kawaii** |
-| ![A rear wing above a red racing shell](media/skins/racer.jpg) | ![Pink cat ears and pastel claws](media/skins/kawaii.jpg) |
-| A rear wing above a red racing shell | Pink cat ears and pastel claws |
-| **Steampunk** | **Astronaut** |
-| ![Copper fittings and a miniature smokestack](media/skins/steampunk.jpg) | ![An amber visor on an ivory spacesuit](media/skins/astronaut.jpg) |
-| Copper fittings and a miniature smokestack | An amber visor on an ivory spacesuit |
-| **Luxury** | **Transparent** |
-| ![Forest-green lacquer with gold trim](media/skins/luxury.jpg) | ![Pale mint shell with an open ribbed canopy](media/skins/transparent.jpg) |
-| Forest-green lacquer with gold trim | Pale mint shell with an open ribbed canopy |
-| **Tropical** | **Manta Ray** |
-| ![Palm fronds and a coral flower](media/skins/tropical.jpg) | ![Swept blue fins and pale tips](media/skins/manta-ray.jpg) |
-| Palm fronds and a coral flower | Swept blue fins and pale tips |
-| **Lotus** | **Mixtape** |
-| ![Layered pink petals on a magenta shell](media/skins/lotus.jpg) | ![A cassette deck in a purple housing](media/skins/mixtape.jpg) |
-| Layered pink petals on a magenta shell | A cassette deck in a purple housing |
+| **[Classic](skins/classic.md)** | **[Bumblebee](skins/bumblebee.md)** |
+| [![Coral armour, ivory joints and the original smiling display.](media/skins/classic.jpg)](skins/classic.md) | [![Black bands wrap the legs. Honeycomb cells on the claws echo the translucent wings.](media/skins/bumblebee.jpg)](skins/bumblebee.md) |
+| **[Space Ranger](skins/space-ranger.md)** | **[Brick Builder](skins/brick-builder.md)** |
+| [![Blue solar-cell grids run from the ivory shell onto the leg and claw panels.](media/skins/space-ranger.jpg)](skins/space-ranger.md) | [![Coloured studs on the crown are paired with twin rows of socket markings on the limbs.](media/skins/brick-builder.jpg)](skins/brick-builder.md) |
+| **[Samurai](skins/samurai.md)** | **[Cyberpunk](skins/cyberpunk.md)** |
+| [![A gold crescent crowns the helmet. Gold-edged plates and red lacing run across the claws and legs.](media/skins/samurai.jpg)](skins/samurai.md) | [![Pink and cyan circuit traces follow the limbs beneath a swept violet crest.](media/skins/cyberpunk.jpg)](skins/cyberpunk.md) |
+| **[Racer](skins/racer.md)** | **[Kawaii](skins/kawaii.md)** |
+| [![Twin stripes and a chequered finish run along the claws below the rear wing.](media/skins/racer.jpg)](skins/racer.md) | [![Stitched hearts in rose and lilac echo the cat ears on the pearlescent shell.](media/skins/kawaii.jpg)](skins/kawaii.md) |
+| **[Steampunk](skins/steampunk.md)** | **[Astronaut](skins/astronaut.md)** |
+| [![Riveted brass grille motifs link the claws and legs to the geared crown.](media/skins/steampunk.jpg)](skins/steampunk.md) | [![Bands on the legs and orbital patches on the claws echo the amber visor and white suit.](media/skins/astronaut.jpg)](skins/astronaut.md) |
+| **[Luxury](skins/luxury.md)** | **[Transparent](skins/transparent.md)** |
+| [![A green jewel sits above forest-green lacquer. Fine gold latticework follows the limbs.](media/skins/luxury.jpg)](skins/luxury.md) | [![Clear moulded panels reveal the chassis and the hinges inside the limbs.](media/skins/transparent.jpg)](skins/transparent.md) |
+| **[Tropical](skins/tropical.md)** | **[Manta Ray](skins/manta-ray.md)** |
+| [![A fibrous coconut husk wraps the shell, legs and claws.](media/skins/tropical.jpg)](skins/tropical.md) | [![Curving gill marks on the limbs continue the sweep of the blue fins.](media/skins/manta-ray.jpg)](skins/manta-ray.md) |
+| **[Lotus](skins/lotus.md)** | **[Mixtape](skins/mixtape.md)** |
+| [![Pink petals open over the crown. Smaller leaves and veins follow the limbs.](media/skins/lotus.jpg)](skins/lotus.md) | [![Twin reels mark the claws, with level meters along the legs below the cassette deck.](media/skins/mixtape.jpg)](skins/mixtape.md) |
 
+## Additions after the film
+
+| | |
+| --- | --- |
+| **17 · [Luxury Noir](skins/luxury-noir.md)** | **18 · [Fire Horse](skins/fire-horse.md)** |
+| [![A gold Art Deco fan opens across black lacquer from a faceted onyx centre.](media/skins/luxury-noir.jpg)](skins/luxury-noir.md) | [![An equine face is moulded into the lid. Swept amber mane ridges and overlapping iron-red plates carry the design onto the legs and claws.](media/skins/fire-horse.jpg)](skins/fire-horse.md) |
+| **19 · [Rust Bucket](skins/rust-bucket.md)** | **20 · [Squishy](skins/squishy.md)** |
+| [![Flaking red oxide and dark pits cover the iron. A rolled rim, folded wire handle and stencilled repair plates recall a salvaged steel pail.](media/skins/rust-bucket.jpg)](skins/rust-bucket.md) | [![Five rounded cushion chambers blend apricot and lilac. Raised dots and piping continue across the limbs.](media/skins/squishy.jpg)](skins/squishy.md) |
 
 [Return to the film and simulator replay](../README.md)
