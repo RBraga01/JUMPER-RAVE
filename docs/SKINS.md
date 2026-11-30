@@ -2,6 +2,12 @@
 
 Select a portrait to see its full 360° rotation. The studio renders show all 20 skins in the same pose. If you have cloned the repository, open `docs/skins.html` in your browser to move between them with the arrow keys.
 
+## Use a skin in the simulator
+
+[Download the simulator skins v2.0.0 (28.55 MB)](https://github.com/RBraga01/JUMPER-RAVE/releases/download/skins-v2.0.0/JUMPER-20-skins-v2.tar.xz). Extract the archive and open the desired `.skin` file in the Jumper appearance loader. The pack contains the 19 custom gallery designs and the Double Crab bonus. Classic is the stock Jumper appearance.
+
+Each custom design page includes a MuJoCo view rendered from the downloadable model. Limb colours are solid in the simulator. The studio portraits and rotations show the film materials.
+
 ## The 16 skins from the film
 
 These are the current studio editions of the designs that appeared in JUMPER RAVE.

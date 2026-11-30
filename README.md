@@ -8,6 +8,8 @@ A six-legged robot takes a tumble, gets back on the beat and joins 99 other Jump
 
 [Watch the full film on YouTube](https://youtu.be/J_yQRcbueYU) · [Explore the 20 skins and the Double Crab bonus in 360°](docs/SKINS.md)
 
+[Download the 20 simulator skins (28.55 MB)](https://github.com/RBraga01/JUMPER-RAVE/releases/download/skins-v2.0.0/JUMPER-20-skins-v2.tar.xz). The pack contains 19 custom designs and the Double Crab coupling shell. Each design page shows the model rendered in MuJoCo alongside its studio artwork.
+
 The film featured 16 skins. [Luxury Noir](docs/skins/luxury-noir.md), [Fire Horse](docs/skins/fire-horse.md), [Rust Bucket](docs/skins/rust-bucket.md) and [Squishy](docs/skins/squishy.md) joined the collection afterwards. Select any portrait in the gallery to see the shell, legs and claws from every angle.
 
 **Double Crab** is a bonus design for two Jumpers. A shared dorsal cover lets one walk, roll the pair onto its twin and take over again after a backward roll. [Watch the Twins clip and replay it in MuJoCo](docs/skins/double-crab.md)

@@ -20,7 +20,7 @@ button{font:inherit;color:inherit;background:transparent;border:1px solid #a7a69
 @media(max-width:740px){section{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 10px}}@media(max-width:340px){section{grid-template-columns:1fr}}
 </style>
 </head>
-<body><main><header><h1>JUMPER RAVE</h1><p>Select a skin to see its full rotation.</p></header>
+<body><main><header><h1>JUMPER RAVE</h1><p>Select a skin to see its studio rotation. <a href="https://github.com/RBraga01/JUMPER-RAVE/releases/download/skins-v2.0.0/JUMPER-20-skins-v2.tar.xz">Download the 20 simulator skins (28.55 MB)</a>.</p></header>
 <section aria-label="Skin gallery"><a class="card" href="media/turntables/classic.avif" data-desc="Coral armour, ivory joints and the original smiling display."><img src="media/skins/classic.jpg" alt="" loading="lazy" width="672" height="448"><span>Classic</span></a>
 <a class="card" href="media/turntables/bumblebee.avif" data-desc="Black bands wrap the legs. Honeycomb cells on the claws echo the translucent wings."><img src="media/skins/bumblebee.jpg" alt="" loading="lazy" width="672" height="448"><span>Bumblebee</span></a>
 <a class="card" href="media/turntables/space-ranger.avif" data-desc="Blue solar-cell grids run from the ivory shell onto the leg and claw panels."><img src="media/skins/space-ranger.jpg" alt="" loading="lazy" width="672" height="448"><span>Space Ranger</span></a>
@@ -45,6 +45,7 @@ button{font:inherit;color:inherit;background:transparent;border:1px solid #a7a69
 <section aria-label="Bonus design"><a class="card" href="media/turntables/double-crab.avif" data-clip="media/double-crab.mp4" data-desc="A shared dorsal cover joins the teal and coral Jumpers."><img src="media/skins/double-crab.jpg" alt="" loading="lazy" width="672" height="448"><span>Double Crab</span></a></section></main>
 <dialog aria-labelledby="skin-name"><div class="head"><h2 id="skin-name"></h2><button type="button" id="close" autofocus>Close</button></div>
 <img id="turn" alt="" width="672" height="448" style="height:auto"><p id="detail"></p>
+<p id="sim-row" hidden><a id="sim-preview">View the MuJoCo appearance</a></p>
 <p id="clip-row" hidden><a id="clip">Watch the walking and tumbling sequence</a></p>
 <footer><button type="button" id="prev">Previous</button><button type="button" id="play">View portrait</button><button type="button" id="next">Next</button></footer></dialog>
 <script>
@@ -59,6 +60,10 @@ function rotation(play){
 function show(i){
   index=(i+cards.length)%cards.length;const card=cards[index];
   el('skin-name').textContent=card.textContent.trim();el('detail').textContent=card.dataset.desc;
+  const slug=card.getAttribute('href').split('/').pop().replace(/\.avif$/,'');
+  el('sim-row').hidden=slug==='classic';
+  if(slug==='classic')el('sim-preview').removeAttribute('href');
+  else el('sim-preview').href='media/simulator-skins/'+slug+'.webp';
   el('clip-row').hidden=!card.dataset.clip;
   if(card.dataset.clip)el('clip').href=card.dataset.clip;else el('clip').removeAttribute('href');
   rotation(!matchMedia('(prefers-reduced-motion: reduce)').matches);
